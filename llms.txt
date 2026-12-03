@@ -1,0 +1,44 @@
+# VanePath
+
+> VanePath is the project planner your clients can see: a visual planner with a client portal built in. Freelancers and small studios (1 to 15 people) plan client projects as linked steps on a canvas, and their client follows progress, approves the plan and requests revisions from one link, without an account.
+
+Key facts:
+- Client portal: live progress, plan approval, file uploads, notes, no client login. Shows the freelancer's own name, logo and brand color. Follows the client's light or dark setting. A sample client page is available at the app address with ?s=vanepath-demo-client-page-sample.
+- Change requests with a limit: the freelancer sets free changes per step and an optional fee for extra ones; the client approves the fee before the request is sent. Requests carry a category (visual, text, timing or the freelancer's own).
+- Client page: the studio's name and logo, the latest work shown large, one-tap approval, latest updates, weekly summary, files, payment steps, scope, decisions and a chat with the team.
+- Client updates: email notes, reminders and a weekly summary; the client can approve by replying "yes" to the email.
+- Payments: payment steps with amounts and the freelancer's own payment link (Stripe, PayPal or any checkout page); the client pays from the same page; paid steps turn green. No invoicing.
+- For agencies: ready-made client projects for 12 kinds of agency (outbound, SEO, web design, branding, social media, paid ads, content, video, PR, email marketing, software, consulting) with steps, client approvals, scope and suggested results; weekly results on the client page (up to 8 numbers such as meetings booked or reply rate, with the change from last week and a goal; entered in the app or sent from Make, n8n or any webhook); two looks for the client page (Studio, and Executive for corporate clients); videos, reports and booking links on the client page (Loom, YouTube, Vimeo, Calendly, Cal.com, HubSpot meetings, Looker Studio, Google Docs / Sheets / Slides / Forms, Figma, Typeform, Miro, Airtable, Canva); webhooks in both directions (a won deal opens a client project from a template; approvals, change requests, finished steps, payments and delivery are sent as signed events).
+- The Monday update can mention results; it only uses numbers the agency entered (checked on the server) and waits for the agency's approval before the client sees it.
+- Voice: speak a task, a question or a list instead of typing; on Windows, Ctrl + Alt + Space opens a small voice bar from anywhere.
+- Windows shortcuts: Ctrl + Shift + Space opens quick notes over any app (can be pinned as a small panel; each note shows when it was added and done), Ctrl + Alt + Space the voice bar; Ctrl + K searches and jumps in every version.
+- The assistant (Ask) answers questions about clients from the agency's own data: changes asked, approvals, payments, delays, who is on what. Client cards show a summary: projects delivered, changes asked and made, payments received and waiting.
+- Also included: client templates, client cards (contacts and internal notes, never shown to the client), image comments and before/after comparison on the client page, away mode (moves work and tells clients), the client page in English, Spanish, German, Portuguese, French and Turkish, one inbox, quick notes with reminders, list / board / week views and custom fields.
+- Team plan: shared canvas, an office view of who is working on what (from task status only), assignment to people or departments, a weekly report with workload by person and project against capacity and who is out, team chat, roles and approvals.
+- Data: full export any time (JSON, tasks as CSV); nothing is deleted when a plan ends (moves to Free); account deletion in Settings.
+- Optional AI: turn a sentence into a project plan, split a task into steps, plan the day. Monthly allowance, optional one-time credit packs.
+- Apps: the web app (any modern browser), a Windows app (Windows 10 and 11, download: https://app.vanepath.com/download/VanePath-setup.exe, page: https://vanepath.com/download.html) and iPhone / Android from the browser (Add to Home Screen), kept in sync. Personal canvas works offline. No Mac app; Mac users use the web app.
+- Support: support@vanepath.com
+- Connections: Google Calendar and Outlook (two-way), GitHub (a merged pull request can complete its step), Slack, email to task, Make, n8n and webhooks (both directions).
+- Import by connecting Asana, ClickUp, monday.com, Trello, Notion or Todoist (read-only, the key is not stored), or from a CSV / JSON file. Export everything at any time (JSON) and the task list (CSV).
+- Not included: invoices, contracts, proposals, docs or wiki, single sign-on.
+- Free plan for personal tasks, no time limit and no credit card: 3 projects, up to 100 open tasks, canvas, list, board and Today views, sync on all devices, works offline.
+- Pricing (USD): Free plan; Pro $20 a month or $200 a year (2 months free); Team $17 per seat a month or $170 a year, 3 seats minimum; Founder $12 a month or $120 a year for the first 100 members, kept while subscribed, no trial; 14-day free trial of Pro or Team.
+
+## Pages
+
+- [Home](https://vanepath.com/): what VanePath does, how a client project runs, pricing, questions
+- [Help](https://vanepath.com/help.html): short video guides, one task each: plan a project, share a client page, approvals, change requests, client message and meeting notes to tasks, the assistant, moving from another app
+- [Features](https://vanepath.com/features.html): short recordings of the app: planning, the client page, approvals, change requests, import and export, Windows shortcuts (quick notes, voice bar), and the AI features (plan from a sentence, client message or meeting notes to tasks, assistant)
+- [Client portal](https://vanepath.com/client-portal.html): what the client page shows, with a link to a sample client page
+- [Integrations](https://vanepath.com/integrations.html): Google Calendar and Outlook, GitHub, Slack, email to task, Make, n8n and webhooks, Loom / Calendly / Looker Studio on the client page, calendar feeds, imports
+- [Comparisons](https://vanepath.com/compare/index.html): how VanePath fits next to Motion, ClickUp and HoneyBook, and how to move your projects over
+- [VanePath and Motion](https://vanepath.com/compare/motion.html): client-facing project plans compared with automatic personal scheduling
+- [VanePath and ClickUp](https://vanepath.com/compare/clickup.html): a focused tool for small studios compared with an all-in-one platform
+- [VanePath and HoneyBook](https://vanepath.com/compare/honeybook.html): how the two work together (HoneyBook for billing, VanePath for the project)
+
+## Legal
+
+- [Privacy Policy](https://vanepath.com/legal/privacy.html)
+- [Terms of Service](https://vanepath.com/legal/terms.html)
+- [Cancellation and Refund Policy](https://vanepath.com/legal/refund.html)

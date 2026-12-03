@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2C2C33"/><stop offset="1" stop-color="#141417"/></linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="240" y1="240" x2="784" y2="784"><stop offset="0" stop-color="#A5B8FF"/><stop offset="0.55" stop-color="#4C6EF5"/><stop offset="1" stop-color="#364FC7"/></linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.8"><stop offset="0" stop-color="#4C6EF5" stop-opacity="0.2"/><stop offset="1" stop-color="#4C6EF5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect width="1024" height="1024" rx="228" fill="url(#glow)"/>
+  <rect x="10" y="10" width="1004" height="1004" rx="218" fill="none" stroke="#748FFC" stroke-opacity="0.4" stroke-width="6"/>
+  <!-- İki eğik şerit: aralarındaki boşluk V çizer, sağdaki yukarıda biter (ilerleme) -->
+  <!-- VanePath işareti (2026-11-30): V ve onay işareti birlikte: sol kol kısa, sağ kol uzun ve yukarıda biter (iş bitti, proje ilerliyor) -->
+  <path d="M250 486 L392 486 L540 744 L398 744 Z" fill="#748FFC" stroke="#748FFC" stroke-width="40" stroke-linejoin="round"/>
+  <path d="M778 236 L636 236 L500 530 L570 724 Z" fill="url(#blue)" stroke="url(#blue)" stroke-width="40" stroke-linejoin="round"/>
+</svg>
