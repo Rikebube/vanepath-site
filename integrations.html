@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Integrations: VanePath with your calendar, GitHub, Slack and email</title>
+<meta name="description" content="Connect Google Calendar or Outlook, GitHub, Slack and email to VanePath. Dated tasks appear in your calendar, merged pull requests finish their steps, client approvals reach Slack and forwarded emails become tasks.">
+<link rel="canonical" href="https://vanepath.com/integrations.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vanepath.com/integrations.html">
+<meta property="og:title" content="Integrations: VanePath with your calendar, GitHub, Slack and email">
+<meta property="og:description" content="Connect Google Calendar or Outlook, GitHub, Slack and email to VanePath. Dated tasks appear in your calendar, merged pull requests finish their steps, client approvals reach Slack and forwarded emails become tasks.">
+<meta property="og:image" content="https://vanepath.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1116">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
+<script>if(!0||Date.now()<0)document.documentElement.classList.add("prelaunch")</script>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="VanePath home"><img src="assets/vanepath-logo.svg" alt="" width="30" height="30"><span><svg class="brand-v" viewBox="230 216 568 548" aria-hidden="true" focusable="false"><defs><linearGradient id="bv1" gradientUnits="userSpaceOnUse" x1="240" y1="240" x2="784" y2="784"><stop offset="0" stop-color="#A5B8FF"/><stop offset="0.55" stop-color="#4C6EF5"/><stop offset="1" stop-color="#364FC7"/></linearGradient></defs><path d="M250 486 L392 486 L540 744 L398 744 Z" fill="#748FFC" stroke="#748FFC" stroke-width="40" stroke-linejoin="round"/><path d="M778 236 L636 236 L500 530 L570 724 Z" fill="url(#bv1)" stroke="url(#bv1)" stroke-width="40" stroke-linejoin="round"/></svg>ane<b>Path</b></span></a>
+    <nav class="nav" aria-label="Main"><a href="features.html">Features</a><a href="client-portal.html">Client portal</a><a href="integrations.html" aria-current="page">Integrations</a><a href="./#pricing">Pricing</a><a href="compare/index.html">Compare</a></nav>
+    <div class="header-cta">
+      <span class="launch-pill" data-soon>Launching soon</span>
+      <a class="signin" href="download.html">Download</a>
+      <a class="signin" data-app href="https://app.vanepath.com/">Sign in</a>
+      <a class="btn btn-blue" data-app href="https://app.vanepath.com/">Start free trial</a><a class="btn btn-blue" data-soon href="#notify">Get notified at launch</a>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="features.html">Features</a>
+  <a href="client-portal.html">Client portal</a>
+  <a href="integrations.html">Integrations</a>
+  <a href="./#pricing">Pricing</a>
+  <a href="compare/index.html">Compare</a>
+  <a href="download.html">Download</a>
+  <a data-app href="https://app.vanepath.com/">Sign in</a>
+  <a class="btn btn-blue" data-app href="https://app.vanepath.com/">Start free trial</a><a class="btn btn-blue" data-soon href="#notify">Get notified at launch</a>
+</div>
+<main id="main" tabindex="-1">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-gcal" viewBox="0 0 24 24"><path d="M18.316 5.684H24v12.632h-5.684V5.684zM5.684 24h12.632v-5.684H5.684V24zM18.316 5.684V0H1.895A1.894 1.894 0 0 0 0 1.895v16.421h5.684V5.684h12.632zm-7.207 6.25v-.065c.272-.144.5-.349.687-.617s.279-.595.279-.982c0-.379-.099-.72-.3-1.025a2.05 2.05 0 0 0-.832-.714 2.703 2.703 0 0 0-1.197-.257c-.6 0-1.094.156-1.481.467-.386.311-.65.671-.793 1.078l1.085.452c.086-.249.224-.461.413-.633.189-.172.445-.257.767-.257.33 0 .602.088.816.264a.86.86 0 0 1 .322.703c0 .33-.12.589-.36.778-.24.19-.535.284-.886.284h-.567v1.085h.633c.407 0 .748.109 1.02.327.272.218.407.499.407.843 0 .336-.129.614-.387.832s-.565.327-.924.327c-.351 0-.651-.103-.897-.311-.248-.208-.422-.502-.521-.881l-1.096.452c.178.616.505 1.082.977 1.401.472.319.984.478 1.538.477a2.84 2.84 0 0 0 1.293-.291c.382-.193.684-.458.902-.794.218-.336.327-.72.327-1.149 0-.429-.115-.797-.344-1.105a2.067 2.067 0 0 0-.881-.689zm2.093-1.931l.602.913L15 10.045v5.744h1.187V8.446h-.827l-2.158 1.557zM22.105 0h-3.289v5.184H24V1.895A1.894 1.894 0 0 0 22.105 0zm-3.289 23.5l4.684-4.684h-4.684V23.5zM0 22.105C0 23.152.848 24 1.895 24h3.289v-5.184H0v3.289z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+    <symbol id="i-slack" viewBox="0 0 24 24"><path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/></symbol>
+    <symbol id="i-asana" viewBox="0 0 24 24"><path d="M18.78 12.653c-2.882 0-5.22 2.336-5.22 5.22s2.338 5.22 5.22 5.22 5.22-2.34 5.22-5.22-2.336-5.22-5.22-5.22zm-13.56 0c-2.88 0-5.22 2.337-5.22 5.22s2.338 5.22 5.22 5.22 5.22-2.338 5.22-5.22-2.336-5.22-5.22-5.22zm12-6.525c0 2.883-2.337 5.22-5.22 5.22-2.882 0-5.22-2.337-5.22-5.22 0-2.88 2.338-5.22 5.22-5.22 2.883 0 5.22 2.34 5.22 5.22z"/></symbol>
+    <symbol id="i-clickup" viewBox="0 0 24 24"><path d="M2 18.439l3.69-2.828c1.961 2.56 4.044 3.739 6.363 3.739 2.307 0 4.33-1.166 6.203-3.704L22 18.405C19.298 22.065 15.941 24 12.053 24 8.178 24 4.788 22.078 2 18.439zM12.04 6.15l-6.568 5.66-3.036-3.52L12.055 0l9.543 8.296-3.05 3.509z"/></symbol>
+    <symbol id="i-trello" viewBox="0 0 24 24"><path d="M21.147 0H2.853A2.86 2.86 0 000 2.853v18.294A2.86 2.86 0 002.853 24h18.294A2.86 2.86 0 0024 21.147V2.853A2.86 2.86 0 0021.147 0zM10.34 17.287a.953.953 0 01-.953.953h-4a.954.954 0 01-.954-.953V5.38a.953.953 0 01.954-.953h4a.954.954 0 01.953.953zm9.233-5.467a.944.944 0 01-.953.947h-4a.947.947 0 01-.953-.947V5.38a.953.953 0 01.953-.953h4a.954.954 0 01.953.953z"/></symbol>
+    <symbol id="i-notion" viewBox="0 0 24 24"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z"/></symbol>
+    <symbol id="i-todoist" viewBox="0 0 24 24"><path d="M21 0H3C1.35 0 0 1.35 0 3v3.858s3.854 2.24 4.098 2.38c.31.18.694.177 1.004 0 .26-.147 8.02-4.608 8.136-4.675.279-.161.58-.107.748-.01.164.097.606.348.84.48.232.134.221.502.013.622l-9.712 5.59c-.346.2-.69.204-1.048.002C3.478 10.907.998 9.463 0 8.882v2.02l4.098 2.38c.31.18.694.177 1.004 0 .26-.147 8.02-4.609 8.136-4.676.279-.16.58-.106.748-.008.164.096.606.347.84.48.232.133.221.5.013.62-.208.121-9.288 5.346-9.712 5.59-.346.2-.69.205-1.048.002C3.478 14.951.998 13.506 0 12.926v2.02l4.098 2.38c.31.18.694.177 1.004 0 .26-.147 8.02-4.609 8.136-4.676.279-.16.58-.106.748-.009.164.097.606.348.84.48.232.133.221.502.013.622l-9.712 5.59c-.346.199-.69.204-1.048.001C3.478 18.994.998 17.55 0 16.97V21c0 1.65 1.35 3 3 3h18c1.65 0 3-1.35 3-3V3c0-1.65-1.35-3-3-3z"/></symbol>
+    <symbol id="i-outlook" viewBox="0 0 24 24"><path d="M3 6.5A2.5 2.5 0 0 1 5.5 4h13A2.5 2.5 0 0 1 21 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5zM3 9h18M8 2.5v3M16 2.5v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M7.5 12.5h3v3h-3z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3.5 6.5A1.5 1.5 0 0 1 5 5h14a1.5 1.5 0 0 1 1.5 1.5v11A1.5 1.5 0 0 1 19 19H5a1.5 1.5 0 0 1-1.5-1.5z M4 6.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-hook" viewBox="0 0 24 24"><path d="M9 7.5a3 3 0 1 1 4.5 2.6L10 16M6.2 13.4a3 3 0 1 0 3.3 4.6h6.5M17.8 13.4a3 3 0 1 1-2.2 5.1L12.2 12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<section class="hero hero--short dark" aria-labelledby="int-title">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow" data-enter>Integrations</p>
+      <h1 id="int-title" data-enter style="--d:80ms">Your calendar, your code, your inbox. <em>One plan.</em></h1>
+      <p class="lead" data-enter style="--d:160ms">VanePath connects to the tools a studio already lives in, so the plan stays current without you copying things over.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section int" aria-labelledby="int-map-title">
+  <div class="wrap">
+    <h2 id="int-map-title" class="int-title">Everything around the project, <em>in one place.</em></h2>
+    <div class="int-points">
+      <div><h3>Your day is already in your calendar.</h3><p>Dated tasks show up in Google Calendar or Outlook, and the meetings you already have block time in your plan.</p></div>
+      <div><h3>Work that finishes itself.</h3><p>When a linked pull request is merged, its step completes on its own and your client sees the progress.</p></div>
+      <div><h3>Requests land where they belong.</h3><p>Forward an email and it becomes a task. Client approvals and change requests reach your team's Slack channel.</p></div>
+    </div>
+
+    <p class="int-pick">Choose a tool to see what it does for you, what VanePath can access and what it never touches.</p>
+    <div class="int-map" data-int-map>
+      <ul class="int-cards" role="tablist" aria-label="Connected tools" aria-orientation="vertical">
+        <li role="presentation"><button class="int-card" type="button" role="tab" id="int-tab-gcal" aria-controls="int-detail-gcal" aria-selected="true" tabindex="0" data-int="0">
+          <span class="int-logo" style="--c:#4285F4"><svg aria-hidden="true"><use href="#i-gcal"/></svg></span>
+          <span class="int-text"><b>Google Calendar</b><small>Two-way sync</small></span>
+          <svg class="int-ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.5L14 7.6"/></svg>
+        </button></li>
+        <li role="presentation"><button class="int-card" type="button" role="tab" id="int-tab-outlook" aria-controls="int-detail-outlook" aria-selected="false" tabindex="-1" data-int="1">
+          <span class="int-logo" style="--c:#0078D4"><svg aria-hidden="true"><use href="#i-outlook"/></svg></span>
+          <span class="int-text"><b>Outlook</b><small>Two-way sync</small></span>
+          <svg class="int-ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.5L14 7.6"/></svg>
+        </button></li>
+        <li role="presentation"><button class="int-card" type="button" role="tab" id="int-tab-github" aria-controls="int-detail-github" aria-selected="false" tabindex="-1" data-int="2">
+          <span class="int-logo" style="--c:#181717"><svg aria-hidden="true"><use href="#i-github"/></svg></span>
+          <span class="int-text"><b>GitHub</b><small>Merged pull requests finish steps</small></span>
+          <svg class="int-ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.5L14 7.6"/></svg>
+        </button></li>
+        <li role="presentation"><button class="int-card" type="button" role="tab" id="int-tab-slack" aria-controls="int-detail-slack" aria-selected="false" tabindex="-1" data-int="3">
+          <span class="int-logo" style="--c:#4A154B"><svg aria-hidden="true"><use href="#i-slack"/></svg></span>
+          <span class="int-text"><b>Slack</b><small>Client approvals and changes</small></span>
+          <svg class="int-ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.5L14 7.6"/></svg>
+        </button></li>
+        <li role="presentation"><button class="int-card" type="button" role="tab" id="int-tab-mail" aria-controls="int-detail-mail" aria-selected="false" tabindex="-1" data-int="4">
+          <span class="int-logo" style="--c:#3b5bdb"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <span class="int-text"><b>Email</b><small>Client updates, and forwards become tasks</small></span>
+          <svg class="int-ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.5L14 7.6"/></svg>
+        </button></li>
+        <li role="presentation"><button class="int-card" type="button" role="tab" id="int-tab-hook" aria-controls="int-detail-hook" aria-selected="false" tabindex="-1" data-int="5">
+          <span class="int-logo" style="--c:#12b886"><svg aria-hidden="true"><use href="#i-hook"/></svg></span>
+          <span class="int-text"><b>Make, n8n and webhooks</b><small>Your CRM and automations, both ways</small></span>
+          <svg class="int-ok" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="9"/><path d="M6 10.4l2.6 2.5L14 7.6"/></svg>
+        </button></li>
+      </ul>
+      <div class="int-hub" aria-hidden="true"><img src="assets/vanepath-logo.svg" alt="" width="44" height="44"></div>
+      <div class="int-panel" data-int-panel>
+        <div class="int-detail" id="int-detail-gcal" role="tabpanel" aria-labelledby="int-tab-gcal" tabindex="0">
+          <div class="int-detail-top"><span class="int-logo" style="--c:#4285F4"><svg aria-hidden="true"><use href="#i-gcal"/></svg></span><span><b>Google Calendar</b><small>Two-way sync</small></span></div>
+          <h3>Your plan and your calendar <em>finally agree.</em></h3>
+          <ul class="int-get"><li>Every task with a date appears in its own VanePath calendar in your Google account.</li><li>Drag it to another day in Google Calendar and the date moves in VanePath too.</li><li>When VanePath plans your day, it puts work only in the free hours between your meetings. A task never lands at the same time as a meeting.</li></ul>
+          <div class="int-perms">
+            <div><p class="int-perm-title">What VanePath can access</p><ul class="int-can"><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Create and update one calendar: the VanePath calendar it makes for you</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>See when you are busy, as free / busy blocks only</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Your email address, to show which account is connected</span></li></ul></div>
+            <div><p class="int-perm-title">What it never does</p><ul class="int-never"><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Read, change or delete your other events</span></li><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>See the titles, guests or notes of your meetings</span></li></ul></div>
+          </div>
+          <p class="int-setup">Connect in Settings › Connections in about a minute. Disconnect any time; connection keys are stored encrypted.</p>
+        </div>
+        <div class="int-detail" id="int-detail-outlook" role="tabpanel" aria-labelledby="int-tab-outlook" tabindex="0" hidden>
+          <div class="int-detail-top"><span class="int-logo" style="--c:#0078D4"><svg aria-hidden="true"><use href="#i-outlook"/></svg></span><span><b>Outlook</b><small>Two-way sync</small></span></div>
+          <h3>The same calm week, <em>on Microsoft 365.</em></h3>
+          <ul class="int-get"><li>Dated tasks appear in a separate VanePath calendar in Outlook.</li><li>Move one in Outlook and the date changes in VanePath.</li><li>When VanePath plans your day, it skips the hours your Outlook meetings already take, so work and meetings never overlap.</li></ul>
+          <div class="int-perms">
+            <div><p class="int-perm-title">What VanePath can access</p><ul class="int-can"><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Microsoft offers a single calendar permission (read and write). VanePath writes only to its own VanePath calendar</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Start and end times from your main calendar, to mark you busy. Nothing else is saved</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Your email address, to show which account is connected</span></li></ul></div>
+            <div><p class="int-perm-title">What it never does</p><ul class="int-never"><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Change or delete the events you made yourself</span></li><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Show your meetings to your clients or your team</span></li></ul></div>
+          </div>
+          <p class="int-setup">Connect in Settings › Connections in about a minute. Disconnect any time; connection keys are stored encrypted.</p>
+        </div>
+        <div class="int-detail" id="int-detail-github" role="tabpanel" aria-labelledby="int-tab-github" tabindex="0" hidden>
+          <div class="int-detail-top"><span class="int-logo" style="--c:#181717"><svg aria-hidden="true"><use href="#i-github"/></svg></span><span><b>GitHub</b><small>Auto-complete</small></span></div>
+          <h3>Merge the code. <em>The client sees the step finish.</em></h3>
+          <ul class="int-get"><li>Add a pull request or issue link to a task.</li><li>When everything linked is merged or closed, the task completes within minutes and the client page moves forward.</li><li>Issues assigned to you show up in your VanePath inbox, and you can close them from there.</li></ul>
+          <div class="int-perms">
+            <div><p class="int-perm-title">What VanePath can access</p><ul class="int-can"><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Only the repositories your personal access token allows</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Issues and pull requests: their status, and closing an issue when you ask</span></li></ul></div>
+            <div><p class="int-perm-title">What it never does</p><ul class="int-never"><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Read or change your code</span></li><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Merge, approve or comment on pull requests</span></li></ul></div>
+          </div>
+          <p class="int-setup">Connect in Settings › Connections in about a minute. Disconnect any time; connection keys are stored encrypted.</p>
+        </div>
+        <div class="int-detail" id="int-detail-slack" role="tabpanel" aria-labelledby="int-tab-slack" tabindex="0" hidden>
+          <div class="int-detail-top"><span class="int-logo" style="--c:#4A154B"><svg aria-hidden="true"><use href="#i-slack"/></svg></span><span><b>Slack</b><small>Team alerts</small></span></div>
+          <h3>Your team hears the client's yes <em>the moment it happens.</em></h3>
+          <ul class="int-get"><li>Client approvals and change requests are posted in the channel you choose.</li><li>Type <code>/vanepath Send the report tomorrow 3pm</code> and the task is added. <code>/vanepath today</code> lists your day.</li><li>Pick Add to VanePath on any message to turn it into a task.</li></ul>
+          <div class="int-perms">
+            <div><p class="int-perm-title">What VanePath can access</p><ul class="int-can"><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Post messages in the channel you choose</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Answer the <code>/vanepath</code> command</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Read a message only when you choose Add to VanePath on it</span></li></ul></div>
+            <div><p class="int-perm-title">What it never does</p><ul class="int-never"><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Read your channels or direct messages</span></li><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Post anywhere you did not choose</span></li></ul></div>
+          </div>
+          <p class="int-setup">Connect in Settings › Connections in about a minute. Disconnect any time; connection keys are stored encrypted.</p>
+        </div>
+        <div class="int-detail" id="int-detail-mail" role="tabpanel" aria-labelledby="int-tab-mail" tabindex="0" hidden>
+          <div class="int-detail-top"><span class="int-logo" style="--c:#3b5bdb"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><span><b>Email</b><small>Client updates</small></span></div>
+          <h3>Meet your client <em>where they already are.</em></h3>
+          <ul class="int-get"><li>Clients get updates and gentle reminders by email, and can approve a step by replying yes.</li><li>Forward any email to your private VanePath address and it becomes a task with the message inside.</li><li>No client login, no new app for them to learn.</li></ul>
+          <div class="int-perms">
+            <div><p class="int-perm-title">What VanePath can access</p><ul class="int-can"><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Only the emails you forward to your private VanePath address</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Your client's reply to an update, to record their decision on that step</span></li></ul></div>
+            <div><p class="int-perm-title">What it never does</p><ul class="int-never"><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Connect to or read your mailbox</span></li><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Email your client without you turning updates on</span></li></ul></div>
+          </div>
+          <p class="int-setup">Connect in Settings › Connections in about a minute. Disconnect any time; connection keys are stored encrypted.</p>
+        </div>
+        <div class="int-detail" id="int-detail-hook" role="tabpanel" aria-labelledby="int-tab-hook" tabindex="0" hidden>
+          <div class="int-detail-top"><span class="int-logo" style="--c:#12b886"><svg aria-hidden="true"><use href="#i-hook"/></svg></span><span><b>Make, n8n and webhooks</b><small>Both directions</small></span></div>
+          <h3>A deal is won. <em>The project is already waiting.</em></h3>
+          <ul class="int-get"><li>A won deal in your CRM opens a client project from your template, named after the client, with its client page ready.</li><li>Approvals, change requests, finished steps, payments and delivery are sent to Make, n8n or your own system.</li><li>Weekly results such as meetings booked or reply rate land on the client page with the change from last week.</li></ul>
+          <div class="int-perms">
+            <div><p class="int-perm-title">What VanePath can access</p><ul class="int-can"><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>What you send to your private webhook address, protected by a key you create</span></li><li><svg class="int-yes" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.4l2.9 2.8 6.1-6.4"/></svg><span>Send events to up to 10 addresses you add, each one signed so your system can check it came from VanePath</span></li></ul></div>
+            <div><p class="int-perm-title">What it never does</p><ul class="int-never"><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Pull data from your other tools on its own</span></li><li><svg class="int-no" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5l7 7M11.5 4.5l-7 7"/></svg><span>Keep sending to an address that keeps failing (it pauses after 20 errors in a row)</span></li></ul></div>
+          </div>
+          <p class="int-setup">Connect in Settings › Connections in about a minute. Disconnect any time; connection keys are stored encrypted.</p>
+        </div>
+      </div>
+      <svg class="int-wires" data-int-wires aria-hidden="true"></svg>
+    </div>
+
+    <div class="int-foot">
+      <div class="int-imports"><ul class="int-minis" aria-label="Import from"><li><span class="int-mini" style="--c:#F06A6A" title="Asana"><svg aria-hidden="true"><use href="#i-asana"/></svg></span><span class="sr-only">Asana</span></li><li><span class="int-mini" style="--c:#7B68EE" title="ClickUp"><svg aria-hidden="true"><use href="#i-clickup"/></svg></span><span class="sr-only">ClickUp</span></li><li><span class="int-mini" style="--c:#0052CC" title="Trello"><svg aria-hidden="true"><use href="#i-trello"/></svg></span><span class="sr-only">Trello</span></li><li><span class="int-mini" style="--c:#000000" title="Notion"><svg aria-hidden="true"><use href="#i-notion"/></svg></span><span class="sr-only">Notion</span></li><li><span class="int-mini" style="--c:#E44332" title="Todoist"><svg aria-hidden="true"><use href="#i-todoist"/></svg></span><span class="sr-only">Todoist</span></li></ul><span>Coming from Asana, ClickUp, monday.com, Trello, Notion or Todoist? <a href="features.html#f6-title">Bring your projects over</a>.</span></div>
+      <button class="icon-toggle" type="button" data-int-toggle aria-pressed="false" aria-label="Pause animation"><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9M11 3.5v9"/></svg><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 3.5l7 4.5-7 4.5z"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand" aria-labelledby="int-list-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">What each one does</p>
+        <h2 id="int-list-title">Connect once, <em>then forget about it.</em></h2>
+      </div>
+      <p class="muted" style="max-width:26em">Everything is set up in the app under Settings, Connections. You can disconnect at any time.</p>
+    </div>
+    <div class="grid-lines cols-3">
+      <div><p class="num">CALENDAR</p><h3>Google Calendar and Outlook</h3><p>Tasks with dates go to a separate VanePath calendar in your account, and moving them there moves them here. Your busy hours are respected when you plan the day.</p></div>
+      <div><p class="num">CODE</p><h3>GitHub</h3><p>Add a pull request or issue link to a task. When everything linked is merged or closed, the task completes and you get a note in your inbox.</p></div>
+      <div><p class="num">TEAM</p><h3>Slack</h3><p>Choose a channel and your team hears about client approvals and change requests the moment they happen, without opening the app.</p></div>
+      <div><p class="num">EMAIL</p><h3>Your client, where they already are</h3><p>Clients get updates and reminders by email and can approve a step by replying. Forward a client's email to your private VanePath address and it becomes a task.</p></div>
+      <div><p class="num">FEEDS</p><h3>Calendar subscription</h3><p>Prefer a read-only feed? Subscribe to your VanePath calendar from any calendar app, or add an outside calendar's link so its events block time.</p></div>
+      <div><p class="num">AUTOMATION</p><h3>Make, n8n and webhooks</h3><p>When a deal is won in your CRM, open a client project from a template, named after the client, with its client page. Approvals, change requests, finished steps, payments and delivery go to Make, n8n or your own system as signed webhooks.</p></div>
+      <div><p class="num">RESULTS</p><h3>Numbers from your tools</h3><p>Send weekly results such as meetings booked or reply rate from any tool that can call a webhook. They appear on the client page with the change from last week.</p></div>
+      <div><p class="num">ON THE PAGE</p><h3>Loom, Calendly and reports</h3><p>Put a Loom walkthrough, a Calendly or Cal.com booking link, a Looker Studio report, Google Slides, Figma or Typeform on the client page. Your client opens them without leaving.</p></div>
+      <div><p class="num">MOVE IN</p><h3>Import from other tools</h3><p>Connect Asana, ClickUp, monday.com, Trello, Notion or Todoist. Projects arrive as projects, sections as columns. The import only reads.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="closing dark" aria-labelledby="closing-title">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <p class="eyebrow">Get started</p>
+    <h2 id="closing-title">Keep your tools. <em>Lose the copying.</em></h2>
+    <p>Start a project, connect your calendar and see your week in one place. 14 days free.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-blue" data-app href="#">Start your free trial</a><a class="btn btn-blue" data-soon href="#notify">Get notified at launch</a>
+      <a class="btn btn-line" href="features.html">See all features</a>
+    </div>
+  </div>
+</section>
+</main>
+<section class="closing dark notify" id="notify" data-soon aria-labelledby="notify-title">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <p class="eyebrow">Launching soon</p>
+    <h2 id="notify-title">Be there <em>on launch day.</em></h2>
+    <p>Leave your email and we'll send you one message when VanePath opens, with your free trial ready to start.</p>
+    <form class="join notify-form" data-join data-source="launch" data-ok="You're on the list. We'll email you on launch day." novalidate>
+      <label class="sr-only" for="notify-email">Email address</label>
+      <input id="notify-email" name="email" type="email" autocomplete="email" placeholder="you@agency.com" required>
+      <button class="btn btn-blue" type="submit">Notify me</button>
+    </form>
+    <p class="form-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="./" aria-label="VanePath home"><img src="assets/vanepath-logo.svg" alt="" width="30" height="30"><span><svg class="brand-v" viewBox="230 216 568 548" aria-hidden="true" focusable="false"><defs><linearGradient id="bv2" gradientUnits="userSpaceOnUse" x1="240" y1="240" x2="784" y2="784"><stop offset="0" stop-color="#A5B8FF"/><stop offset="0.55" stop-color="#4C6EF5"/><stop offset="1" stop-color="#364FC7"/></linearGradient></defs><path d="M250 486 L392 486 L540 744 L398 744 Z" fill="#748FFC" stroke="#748FFC" stroke-width="40" stroke-linejoin="round"/><path d="M778 236 L636 236 L500 530 L570 724 Z" fill="url(#bv2)" stroke="url(#bv2)" stroke-width="40" stroke-linejoin="round"/></svg>ane<b>Path</b></span></a>
+        <p class="blurb">The project planner your clients can see. Plan the project, show the client, get the approval.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul><li><a href="features.html">Features</a></li><li><a href="./#how">How it works</a></li><li><a href="client-portal.html">Client portal</a></li><li><a href="integrations.html">Integrations</a></li><li><a href="features.html#ai">AI</a></li><li><a href="./#pricing">Pricing</a></li><li><a href="./#faq">Questions</a></li><li><a href="help.html">Help and video guides</a></li><li><a href="security.html">Security and data</a></li><li><a href="partners.html">Partner program</a></li></ul>
+      </div>
+      <div>
+        <h2>Compare</h2>
+        <ul><li><a href="compare/index.html">All comparisons</a></li><li><a href="compare/motion.html">VanePath and Motion</a></li><li><a href="compare/clickup.html">VanePath and ClickUp</a></li><li><a href="compare/honeybook.html">VanePath with HoneyBook</a></li></ul>
+      </div>
+      <div>
+        <h2>Get started</h2>
+        <ul><li><a data-app href="https://app.vanepath.com/">Open the web app</a></li><li><a href="download.html">Download for Windows</a></li><li><a data-app href="https://app.vanepath.com/">Start your free trial</a></li><li><a href="mailto:support@vanepath.com">Contact support</a></li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> VanePath. All rights reserved.</span>
+      <span><a href="legal/privacy.html">Privacy Policy</a> · <a href="legal/terms.html">Terms of Service</a> · <a href="legal/refund.html">Refund Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>window.TR = {"url":"https://xsrendwqciuauwrpzlwu.supabase.co","key":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhzcmVuZHdxY2l1YXV3cnB6bHd1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUxMTY3MTIsImV4cCI6MjExMDY5MjcxMn0.kZs6vNUrH84Es6_qmGsqGCpKsxgQYjyOaGBMBch37Fs","app":"https://app.vanepath.com/","prices":{"pro":{"month":29,"year":290,"included":1,"seat":{"month":0,"year":0}},"team":{"month":79,"year":790,"included":3,"seat":{"month":19,"year":190}},"agency":{"month":299,"year":2990,"included":15,"seat":{"month":17,"year":170}}}};</script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
