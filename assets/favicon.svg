@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Arama sonuçları ve sekme için (2026-12-12): köşesiz, tamamen dolu koyu zemin; Google simgeyi daireye koyar, şeffaf köşeli kutu beyaz zeminde küçük kalıyordu -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2C2C33"/><stop offset="1" stop-color="#141417"/></linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="240" y1="240" x2="784" y2="784"><stop offset="0" stop-color="#A5B8FF"/><stop offset="0.55" stop-color="#4C6EF5"/><stop offset="1" stop-color="#364FC7"/></linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.8"><stop offset="0" stop-color="#4C6EF5" stop-opacity="0.2"/><stop offset="1" stop-color="#4C6EF5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#glow)"/>
+  <g transform="translate(512 512) scale(0.92) translate(-514 -490)">
+    <path d="M250 486 L392 486 L540 744 L398 744 Z" fill="#748FFC" stroke="#748FFC" stroke-width="40" stroke-linejoin="round"/>
+    <path d="M778 236 L636 236 L500 530 L570 724 Z" fill="url(#blue)" stroke="url(#blue)" stroke-width="40" stroke-linejoin="round"/>
+  </g>
+</svg>
